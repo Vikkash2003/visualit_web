@@ -30,6 +30,9 @@ export default function PricingSection() {
             {/* Background Glow */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] bg-purple-900/10 rounded-full blur-[120px] pointer-events-none"></div>
 
+            {/* Top Fade */}
+            <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-black to-transparent z-20 pointer-events-none" />
+
             <div className="flex flex-col items-center justify-center max-w-2xl mx-auto relative z-10">
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}

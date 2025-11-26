@@ -15,6 +15,9 @@ const OurStorySection = () => {
 
     return (
         <section id="our-story" className="min-h-screen py-20 px-6 w-full relative overflow-hidden snap-start scroll-mt-24 flex items-center">
+            {/* Top Fade */}
+            <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-black to-transparent z-20 pointer-events-none" />
+
             <div className="max-w-7xl mx-auto relative z-10 w-full">
                 {/* Story Section */}
                 <div

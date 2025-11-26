@@ -71,10 +71,9 @@ const AchievementSection = () => {
     };
 
     return (
-        <section id="achievements" className="relative py-32 bg-black overflow-hidden" ref={containerRef}>
-            {/* Background Elements */}
-            <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#1DB954]/20 to-transparent"></div>
-            <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#1DB954]/20 to-transparent"></div>
+        <section id="achievements" className="relative py-32 overflow-hidden" ref={containerRef}>
+            {/* Top Fade */}
+            <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-black to-transparent z-20 pointer-events-none" />
 
             {/* Ambient Glow */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#1DB954]/5 rounded-full blur-[120px] pointer-events-none"></div>

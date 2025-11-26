@@ -37,9 +37,12 @@ export function FeatureSection() {
     };
 
     return (
-        <section id="feature" className="min-h-screen w-full py-32 px-4 relative overflow-hidden bg-black snap-start scroll-mt-24">
+        <section id="feature" className="min-h-screen w-full py-32 px-4 relative overflow-hidden snap-start scroll-mt-24">
             {/* Background Glow */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] bg-[#1DB954]/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+            {/* Top Fade */}
+            <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-black to-transparent z-20 pointer-events-none" />
 
             <div className="max-w-7xl mx-auto relative z-10 w-full">
                 {/* Header */}

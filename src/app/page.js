@@ -1,6 +1,6 @@
 import Navigation from '@/components/Navigation'
 import HeroSection from '@/components/HeroSection'
-import AboutVisuaLitSection from "@/components/AboutVisuaLitSection"
+import AboutVisuaLitSection from '@/components/AboutVisuaLitSection'
 import FeatureSection from "@/components/FeatureSection"
 import PricingSection from "@/components/PricingSection"
 import OurStorySection from "@/components/OurStorySection"
@@ -12,10 +12,11 @@ export default function Home() {
         <main className="min-h-screen snap-y snap-mandatory overflow-y-auto">
             <Navigation />
             <HeroSection />
+            <AboutVisuaLitSection />
             <FeatureSection />
+            <AchievementSection />
             <PricingSection />
             <OurStorySection />
-            <AchievementSection />
             <Footer />
         </main>
     )
