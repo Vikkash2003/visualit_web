@@ -1,131 +1,60 @@
-"use client";
-import React, { useState } from "react";
-import { cn } from "@/lib/utils";
-import {
-    IconBrain,
-    IconBolt,
-    IconEye,
-    IconBook,
-    IconSparkles,
-    IconRocket,
-    IconShield,
-    IconHeart,
-    IconPhoto,
-    IconVolume,
-    IconBook2,
-    IconDeviceMobile,
-    IconFlame,
-} from "@tabler/icons-react";
-import { motion } from "framer-motion";
-import { contentData } from "@/lib/contentData";
+'use client'
+import { contentData } from '@/lib/contentData'
+import { Image, Speaker, BookOpen, Smartphone, Heart, Flame, Brain, Sparkles } from 'lucide-react'
+import { motion } from 'framer-motion'
 
-export function FeatureSection() {
-    // Icon mapping
+const FeatureSection = () => {
     const iconMap = {
-        'Brain': IconBrain,
-        'Bolt': IconBolt,
-        'Eye': IconEye,
-        'Book': IconBook,
-        'BookOpen': IconBook2,
-        'Sparkles': IconSparkles,
-        'Rocket': IconRocket,
-        'Shield': IconShield,
-        'Heart': IconHeart,
-        'Image': IconPhoto,
-        'SpeakerWave': IconVolume,
-        'DevicePhoneMobile': IconDeviceMobile,
-        'Fire': IconFlame
-    };
+        'Image': Image,
+        'SpeakerWave': Speaker, // Mapped SpeakerWave to Speaker
+        'BookOpen': BookOpen,
+        'DevicePhoneMobile': Smartphone, // Mapped DevicePhoneMobile to Smartphone
+        'Heart': Heart,
+        'Fire': Flame, // Mapped Fire to Flame
+        'Brain': Brain,
+        'Sparkles': Sparkles
+    }
 
     return (
-        <section id="feature" className="min-h-screen w-full py-24 px-4 relative overflow-hidden snap-start scroll-mt-24 flex items-center">
-            <div className="max-w-7xl mx-auto relative z-10 w-full">
-                {/* Header */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6 }}
-                    className="text-center mb-20"
-                >
-                    <div className="inline-flex items-center gap-2 px-4 py-2 bg-green-500/10 border border-green-500/20 rounded-full backdrop-blur-sm mb-6">
-                        <IconSparkles className="w-4 h-4 text-green-400" />
-                        <span className="text-sm text-green-600 font-medium">{contentData.features.badge.text}</span>
-                    </div>
-                    <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6">
-                        A New Way to{" "}
-                        <span className="bg-gradient-to-r from-green-700 via-green-400 to-green-600 bg-clip-text text-transparent">
-                            Experience Stories
-                        </span>
-                    </h2>
-                    <p className="text-gray-400 text-xl max-w-3xl mx-auto leading-relaxed">
-                        {contentData.features.subtitle}
-                    </p>
-                </motion.div>
+        <section id="feature" className="py-20 bg-black relative overflow-hidden">
+            {/* Background Elements */}
+            <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+                <div className="absolute top-[20%] right-[-10%] w-[500px] h-[500px] bg-purple-500/10 rounded-full blur-[120px]"></div>
+                <div className="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-green-500/10 rounded-full blur-[120px]"></div>
+            </div>
 
-                {/* Features Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 auto-rows-fr">
-                    {contentData.features.items.map((feature, index) => (
-                        <FeatureCard key={feature.title} feature={feature} index={index} iconMap={iconMap} />
-                    ))}
+            <div className="max-w-7xl mx-auto px-6 relative z-10">
+                <div className="text-center mb-16">
+                    <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white/5 border border-white/10 rounded-full backdrop-blur-sm mb-6">
+                        <Sparkles className="w-4 h-4 text-[#1DB954]" />
+                        <span className="text-xs text-white/80 font-medium">{contentData.features.badge.text}</span>
+                    </div>
+                    <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">{contentData.features.title}</h2>
+                    <p className="text-gray-400 max-w-2xl mx-auto text-lg">{contentData.features.subtitle}</p>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    {contentData.features.items.map((item, index) => {
+                        const Icon = iconMap[item.icon] || Sparkles
+                        return (
+                            <motion.div
+                                key={index}
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: index * 0.1 }}
+                                className="group p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#1DB954]/30 transition-all duration-300 hover:-translate-y-1"
+                            >
+                                <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${item.gradient} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
+                                    <Icon className="w-6 h-6 text-white" />
+                                </div>
+                                <h3 className="text-xl font-bold text-white mb-2">{item.title}</h3>
+                                <p className="text-gray-400 text-sm leading-relaxed">{item.description}</p>
+                            </motion.div>
+                        )
+                    })}
                 </div>
             </div>
         </section>
-    );
+    )
 }
-
-function FeatureCard({ feature, index, iconMap }) {
-    const [isHovered, setIsHovered] = useState(false);
-    const { title, description, icon, gradient } = feature;
-    const delay = index * 0.1;
-    const IconComponent = iconMap[icon];
-
-    return (
-        <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: delay }}
-            onMouseEnter={() => setIsHovered(true)}
-            onMouseLeave={() => setIsHovered(false)}
-            className="group relative h-full p-6 rounded-3xl transition-all duration-300 hover:bg-white/5"
-        >
-            <div className="relative z-10 flex flex-col h-full">
-                {/* Icon */}
-                <div className={cn(
-                    "mb-6 inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-white/5 transition-all duration-500 group-hover:scale-110",
-                    isHovered ? gradient : "text-gray-400"
-                )}>
-                    <div className={cn(
-                        "text-2xl transition-colors duration-300",
-                        isHovered ? "text-white" : "text-gray-400"
-                    )}>
-                        <IconComponent />
-                    </div>
-                </div>
-
-                {/* Title */}
-                <h3 className={cn(
-                    "text-xl font-bold mb-3 transition-all duration-300",
-                    isHovered ? "text-white" : "text-gray-200"
-                )}>
-                    {title}
-                </h3>
-
-                {/* Description */}
-                <p className="text-gray-500 text-sm leading-relaxed group-hover:text-gray-400 transition-colors duration-300 flex-grow">
-                    {description}
-                </p>
-
-                {/* Hover Line */}
-                <div className={cn(
-                    "h-0.5 w-0 mt-6 transition-all duration-500 rounded-full bg-gradient-to-r",
-                    gradient,
-                    isHovered ? "w-full opacity-100" : "w-0 opacity-0"
-                )} />
-            </div>
-        </motion.div>
-    );
-}
-
-export default FeatureSection;
+export default FeatureSection

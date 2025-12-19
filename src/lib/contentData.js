@@ -37,28 +37,22 @@ export const contentData = {
       line2: "Visualize.",
       line3: "Understand."
     },
-    subtitle: "Transform your reading experience with AI-powered visualizations. Bridging the gap between text and imagination.",
+    subtitle: "VisualIt transforms ordinary text into vivid visuals, dynamic audio, and multi-sensory storytelling — powered by AI that understands your book as deeply as you do.",
     featurePills: [
       { icon: "Eye", text: "Real-time Visualization" },
       { icon: "BookOpen", text: "Smart Reading" }
     ],
     ctaButtons: {
       primary: {
-        text: "Download Now",
+        text: "Get Started Free",
         icon: "Download"
       },
       secondary: {
-        text: "Watch Demo",
+        text: "Watch How It Works",
         icon: "Play"
       }
     },
-    socialProof: {
-      users: "100+ users",
-      rating: {
-        stars: 5,
-        score: "4.9/5"
-      }
-    }
+
   },
 
   // About Section
@@ -90,9 +84,10 @@ export const contentData = {
     story: {
       title: "Our Story",
       paragraphs: [
-        "Our journey started in a university classroom, where we came together as friends to complete a module for our degree. The project was, at first, an academic requirement.",
-        "But as we delved into the research, we were struck by a clear problem: for many, reading is a barrier, not a gateway. Traditional books often lack the engagement needed for young minds and the accessibility required by neurodiverse individuals. Our \"project\" suddenly found its \"purpose.\"",
-        "What began as an assignment became a mission. We saw the power of combining AI-driven visuals and immersive audio to create a truly multi-sensory reading experience. When the semester ended, our team made a unanimous decision: this was too important to leave behind. We are now committed to taking VisuaLit from a concept to a platform that reimagines reading for everyone."
+        "Built in a Classroom. Growing into a Movement.** We started VisualIt as a simple university project — just a group of friends trying to complete a module. But during our research, something became painfully clear:",
+        "For many people, reading is a barrier, not a gateway. Traditional books lack the engagement young minds need. Neurodivergent learners struggle with comprehension. Busy readers can’t find the time or focus. And the magic of reading is fading for too many.",
+        "So our “project” found its purpose. We discovered the power of combining AI-driven visuals, rich audio, and clean UI to create a reading experience that feels alive. When the semester ended, we made a decision:",
+        "This wasn’t just a grade. This was a mission. Today, VisualIt is our commitment to reimagining reading — making it more immersive, more inclusive, and more inspiring for every kind of reader."
       ]
     }
   },
@@ -104,48 +99,48 @@ export const contentData = {
       text: "VisuaLit Features"
     },
     title: "A New Way to Experience Stories",
-    subtitle: "Our AI-driven features transform static ebooks into immersive, multi-sensory experiences designed for a new generation of readers.",
+    subtitle: "Our AI-driven features transform static ebooks into immersive, multi-sensory journeys designed for the next generation of readers.",
     items: [
       {
         icon: "Image",
         title: "AI Character & Scene Visualization",
-        description: "See your story come to life. Our AI generates stunning images of characters and key scenes as you read.",
+        description: "See your story come alive. VisualIt generates stunning images of characters, worlds, and key scenes — completely unique to the book you're reading.",
         gradient: "from-purple-500 to-pink-500"
       },
       {
         icon: "SpeakerWave",
         title: "Immersive Multi-Voice Audiobooks",
-        description: "Our AI assigns unique, character-specific voices, turning your ebook into a full-cast audio drama.",
+        description: "Not just narration — a full cast. AI assigns unique voices to characters, turning every chapter into an audio drama.",
         gradient: "from-blue-500 to-cyan-500"
       },
       {
         icon: "BookOpen",
-        title: "Enhanced UI & Integrated Dictionary",
-        description: "Stay in the flow with a clean, modern interface that features an integrated dictionary for contextual learning.",
+        title: "Enhanced UI + Smart Dictionary",
+        description: "Tap. Learn. Keep reading. A clean, modern reading interface with an integrated dictionary that teaches without interrupting your flow.",
         gradient: "from-green-500 to-emerald-500"
       },
       {
         icon: "DevicePhoneMobile",
         title: "Cross-Platform (iOS & Android)",
-        description: "Built with Flutter, VisuaLit provides a seamless, native reading experience on both iOS and Android devices.",
+        description: "Built with Flutter for a seamless, native reading experience on any device.",
         gradient: "from-yellow-500 to-orange-500"
       },
       {
         icon: "Heart",
         title: "Designed for Accessibility",
-        description: "Our core mission is to help struggling readers and neurodivergent individuals with integrated visual and auditory aids.",
+        description: "Created for struggling readers and neurodivergent users — with integrated visual + auditory aids that make comprehension effortless.",
         gradient: "from-pink-500 to-rose-500"
       },
       {
         icon: "Fire",
         title: "Reading Streaks & Gamification",
-        description: "Stay motivated and build a consistent reading habit with gamified elements like our reading streak tracker.",
+        description: "Stay motivated with streaks, achievements, and progress tracking that make reading addictively fun.",
         gradient: "from-red-500 to-orange-500"
       },
       {
         icon: "Brain",
-        title: "Advanced NLP Pipeline",
-        description: "Our 'agentic NLP pipeline' (using spaCy & BookNLP) accurately identifies characters and scenes to power the AI.",
+        title: "Advanced AI (spaCy + BookNLP)",
+        description: "Our intelligent NLP pipeline accurately identifies characters, scenes, relationships, and emotions — powering VisualIt’s immersive experience.",
         gradient: "from-indigo-500 to-purple-500"
       },
       {
@@ -216,9 +211,9 @@ export const contentData = {
         },
         features: [
           "Standard Ebook Reader",
-          "Integrated Dictionary",
-          "Community & Reading Streak Access",
-          "Browse Book Marketplace",
+          "Smart Dictionary",
+          "Community & Streak tracking",
+          "Browse Marketplace",
           "Limited AI Visualizations",
           "Standard Text-to-Speech Audio"
         ],
@@ -227,7 +222,7 @@ export const contentData = {
       {
         id: "premium",
         title: "Premium",
-        description: "Unlock the full multi-sensory experience with unlimited AI generation.",
+        description: "Unlock unlimited AI experiences.",
         monthlyPrice: 6.99,
         annuallyPrice: 69.90,
         badge: "Best Value",
@@ -237,11 +232,12 @@ export const contentData = {
           annually: "Billed in one annual payment"
         },
         features: [
-          "Everything in Free, plus:",
-          "More AI Character & Scene Visualizations",
-          "Immersive, Multi-Speaker Audiobooks",
-          "Extensive Support",
-          "Customizable Visualization Styles",
+          "Everything in Free, plus",
+          "  Unlimited AI character & scene visuals",
+          "  Full multi-speaker audio",
+          "  Customizable visualization styles",
+          "  Priority support",
+          "  Full-access AI engine",
         ],
         link: "#"
       }

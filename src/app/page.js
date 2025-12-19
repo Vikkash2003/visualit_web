@@ -13,9 +13,9 @@ export default function Home() {
             <Navigation />
             <HeroSection />
             <FeatureSection />
+            <AchievementSection />
             <PricingSection />
             <OurStorySection />
-            <AchievementSection />
             <Footer />
         </main>
     )
